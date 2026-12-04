@@ -137,7 +137,6 @@
 
 	main .text-guide, .title-image p {
 		margin-top: 0;
-		font-size: 15px;
 	}
 
 	.text-guide ol {
@@ -146,6 +145,7 @@
 
 	.text-guide p, .title-image p {
 		text-indent: 0;
+		font-size: 15px;
 	}
 
 	.image-additional p {
