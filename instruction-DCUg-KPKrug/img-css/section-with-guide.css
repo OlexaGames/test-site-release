@@ -21,6 +21,9 @@ header {
 	font-weight: 500;
 	justify-content: space-between;
 	align-items: center;
+    transition:
+        background-color 0.2s ease,
+        transform 0.12s ease;
     -webkit-tap-highlight-color: transparent;
     -webkit-touch-callout: none;
 }
@@ -31,12 +34,6 @@ header {
 
 .dropbtn.active .arrow {
     transform: rotate(180deg);
-}
-
-.dropbtn {
-    transition:
-        background-color 0.2s ease,
-        transform 0.12s ease;
 }
 
 @media (hover: hover) and (pointer: fine) {
