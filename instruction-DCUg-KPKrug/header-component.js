@@ -26,7 +26,7 @@ class HeaderComponent extends HTMLElement {
                         <li><a href="${basePath}service-maintenance.html" class="menu-element">Сервисное<br>обслуживание</a></li>
                         <li><a href="${basePath}replacing-configuring-modules.html" class="menu-element">Замена, настройка,<br>соединение модулей</a></li>
                         <li><a href="${basePath}possible-malfunctions.html" class="menu-element">Возможные<br>неисправности</a></li>
-                        <li><a href="${basePath}work-with-OMUL2.html" class="menu-element">Работа с<br>ОМУЛ</a></li>
+                        <li><a href="${basePath}work-with-OMUL2.html" class="menu-element">Работа с ОМУЛ</a></li>
                     </ul>
                 </nav>
                 <button class="burger" id="burger" aria-label="Открыть меню" aria-expanded="false">
