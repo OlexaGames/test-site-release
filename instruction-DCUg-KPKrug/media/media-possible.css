@@ -238,3 +238,15 @@
     }
 
 }
+
+/* Общая адаптация шапки и навигации (версия меню 1.7) */
+@media (min-width: 768px) and (max-width: 1100px) {
+    .menu li,
+    .menu .menu-element {
+        width: auto;
+    }
+
+    .menu li {
+        margin: 0;
+    }
+}
