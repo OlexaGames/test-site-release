@@ -65,49 +65,65 @@ header {
 	z-index: 100;
 }
 
+/* Навигация: гибкая ширина пунктов без ручного расчёта */
+.menu {
+    flex: 1 1 auto;
+    min-width: 0;
+}
+
 .menu ul {
-	margin: 0;
+    display: flex;
+    align-items: stretch;
+    margin: 0;
+    padding: 0;
+    list-style: none;
 }
 
 .menu li {
-	text-align: center;
-	margin: 0 -2.2px 0 -2.2px;
-}
-
-.menu li, .menu .menu-element {
-	display: inline-block;
-	list-style-type: none;
-	width: 200px;
+    flex: 1 1 0;
+    min-width: 0;
+    margin: 0;
+    text-align: center;
 }
 
 .menu .menu-element {
-	text-decoration: none;
-	border-bottom: 5px solid transparent;
-	padding: 23px 0 20px 0;
-	color: black;	
-	font-size: 16px;
-	font-weight: 500;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    min-height: 90px;
+    padding: 18px 12px 13px;
+    color: #000;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 1.3;
+    text-align: center;
+    text-decoration: none;
+    border-bottom: 5px solid transparent;
 }
 
 .menu .menu-element:hover {
-	background-color: #8080804a;
-	border-bottom: 5px solid #114a82c7; /* #184673c7 #1d5d9bc7 #114a82c7 */
+    background-color: #8080804a;
+    border-bottom-color: #114a82c7;
 }
 
 .logo-header {
-	max-width: 280px;
-	width: 100%;
+    display: block;
+    width: 100%;
+    max-width: 280px;
 }
 
 .logo-mobile {
-	display: none;
-	width: 120px;
+    display: none;
+    width: 120px;
     margin-bottom: 6px;
 }
 
 .image-btn {
-	margin-right: 20px;
-    margin-top: 6px;
+    flex: 0 0 auto;
+    display: block;
+    margin: 6px 20px 0 12px;
 }
 
 /* ----Основа Сайта---- */
@@ -237,71 +253,104 @@ body.no-scroll {
     transition: transform 400ms ease;
 }
 
-@media (max-width: 767px) {
+/* Бургер включается до того, как пункты навигации начнут переноситься */
+@media (max-width: 1100px) {
+    header {
+        min-height: 60px;
+        height: 60px;
+        box-sizing: border-box;
+        opacity: 0.97;
+    }
+
     .burger {
         display: flex;
+        flex: 0 0 auto;
+        z-index: 102;
     }
 
     .menu {
-    	display: flex;
+        display: flex;
         position: fixed;
-        top: 0;
-        left: -100%;
+        inset: 0 auto 0 -100%;
         width: 100%;
         height: 100vh;
+        height: 100dvh;
+        box-sizing: border-box;
+        align-items: center;
+        justify-content: center;
+        padding: 80px 20px 30px;
         background: #fff;
         transition: left 0.3s ease;
-        z-index: 5;
+        z-index: 101;
         overflow-y: auto;
+        overscroll-behavior: contain;
     }
 
     .menu ul {
-		display: flex;
+        width: min(100%, 340px);
         flex-direction: column;
+        align-items: stretch;
+        gap: 16px;
         margin: auto;
-        padding: 0;
-    }
-
-    .active .menu-element:hover {
-        background-color: #114a8214;
-        border-bottom: 2px solid #114a8245;
-    }
-
-    .active .menu-element {
-        padding: 12px;
-        border-bottom: none;
-        color: #154977;
-        background-color: #114a8214;
-        border-radius: 20px;
-        border: 2px solid #114a8245;
-    }
-
-    header {
-        opacity: 0.97;
-        height: 30px;
     }
 
     .menu li {
-    	width: max-content;
-        margin: 15px 0;
+        width: 100%;
+        margin: 0;
+    }
+
+    .menu .menu-element,
+    .menu .menu-element:hover {
+        display: flex;
+        width: 100%;
+        min-height: 64px;
+        padding: 12px 16px;
+        color: #154977;
+        background-color: #114a8214;
+        border: 2px solid #114a8245;
+        border-radius: 18px;
+        font-size: 16px;
+        line-height: 1.35;
     }
 
     .menu.active {
         left: 0;
     }
 
-    .active.burger::before {
-        transform: rotate(45deg) translate(5px, 5px); 
+    .burger.active::before {
+        transform: rotate(45deg) translate(5px, 5px);
     }
 
-    .active.burger::after {
-        transform: rotate(-45deg) translate(5px, -5px); 
+    .burger.active::after {
+        transform: rotate(-45deg) translate(5px, -5px);
     }
 
-    .active .burger-line {
+    .burger.active .burger-line {
         opacity: 0;
     }
 }
 
+@media (max-width: 767px) {
+    header {
+        min-height: 60px;
+        height: 60px;
+    }
 
+    .burger {
+        margin-left: 18px;
+    }
 
+    .image-btn {
+        margin: 0 16px 0 auto;
+        padding: 0;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .menu,
+    .burger-line,
+    .burger::before,
+    .burger::after {
+        transition: none;
+    }
+}
