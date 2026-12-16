@@ -27,7 +27,11 @@
     /* Голова сайта */
 
 	.logo-header {
-		width: 85%;
+		display: none;
+	}
+
+	.logo-mobile {
+		display: block;
 	}
 
 	.menu li, .menu .menu-element {
