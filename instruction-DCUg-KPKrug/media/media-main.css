@@ -82,7 +82,11 @@
 	/* Голова сайта */
 
 	.logo-header {
-	    width: 95px; /* width: 200px; */
+		display: none;
+	}
+
+	.logo-mobile {
+		display: block;
 	}
 
 	.image-btn {
