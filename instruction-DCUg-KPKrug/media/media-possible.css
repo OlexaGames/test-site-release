@@ -20,37 +20,8 @@
 }  /* Разрешение 1024 - 1250 */ 
 
 @media (min-width: 768px) and (max-width: 1023px) {
-    .menu .menu-element {
-        font-size: 14px;
-    }
-
-    /* Голова сайта */
-
-	.logo-header {
-		display: none;
-	}
-
-	.logo-mobile {
-		display: block;
-	}
-
-	.image-btn {
-	    padding-right: 20px;
-	}
-
-	.menu li, .menu .menu-element {
-		width: 144px;
-	}
-
-	.menu .menu-element {
-		font-size: 14px;
-	}
-
-	.image-btn {
-		margin-right: 0;
-	}
-
-	/* Содержимое раздела */
+/* Голова сайта */
+/* Содержимое раздела */
 
 	.text-guide .issue-title {
 		padding: 15px 30px 10px;
@@ -78,15 +49,7 @@
 }    /* Разрешение 768 - 1023 */
 
 @media (min-width: 320px) and (max-width: 767px) {
-    .logo-header {
-        display: none;
-    }
-
-    .logo-mobile {
-        display: block;
-    }
-
-    .chapter-title {
+.chapter-title {
         font-size: 21px;
     }
 
@@ -247,14 +210,3 @@
 
 }
 
-/* Общая адаптация шапки и навигации (версия меню 1.7) */
-@media (min-width: 768px) and (max-width: 1100px) {
-    .menu li,
-    .menu .menu-element {
-        width: auto;
-    }
-
-    .menu li {
-        margin: 0;
-    }
-}

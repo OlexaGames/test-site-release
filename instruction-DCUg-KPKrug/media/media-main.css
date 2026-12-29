@@ -19,32 +19,7 @@
 	}
 
 	/* Голова сайта */
-
-	.logo-header {
-		display: none;
-	}
-
-	.logo-mobile {
-		display: block;
-	}
-
-	.image-btn {
-	    padding-right: 20px;
-	}
-
-	.menu li, .menu .menu-element {
-		width: 144px;
-	}
-
-	.menu .menu-element {
-		font-size: 14px;
-	}
-
-/*	.image-btn {
-		margin-right: 0;
-	}*/
-
-	/* Главное меню */
+/* Главное меню */
 
 	.main-wrapper-title h1 {
 		font-size: 65px;
@@ -80,22 +55,7 @@
 	}
 
 	/* Голова сайта */
-
-	.logo-header {
-		display: none;
-	}
-
-	.logo-mobile {
-		display: block;
-	}
-
-	.image-btn {
-		margin-right: 0;
-	    text-align: right;
-	    padding-right: 20px;
-	}
-
-	/* Главное меню и секция с гайдами*/
+/* Главное меню и секция с гайдами*/
 
 	.main-wrapper-title {
 		height: 100vh;
@@ -181,14 +141,3 @@
 	}
 }
 
-/* Общая адаптация шапки и навигации (версия меню 1.7) */
-@media (min-width: 768px) and (max-width: 1100px) {
-    .menu li,
-    .menu .menu-element {
-        width: auto;
-    }
-
-    .menu li {
-        margin: 0;
-    }
-}

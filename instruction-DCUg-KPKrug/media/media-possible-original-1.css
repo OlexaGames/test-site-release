@@ -39,24 +39,7 @@
 	}
 
 	/* Голова сайта */
-
-	.logo-header {
-		width: 85%;
-	}
-
-	.menu li, .menu .menu-element {
-		width: 144px;
-	}
-
-	.menu .menu-element {
-		font-size: 14px;
-	}
-
-	.image-btn {
-		margin-right: 0;
-	}
-
-	/* Содержимое раздела */
+/* Содержимое раздела */
 
 	body {
 		background-color: white;
@@ -172,23 +155,7 @@
 	}
 
 	/* Голова сайта */
-
-	.logo-header {
-		display: none;
-/*	    width: 95px; /* width: 200px; */
-	}
-
-	.logo-mobile {
-		display: block;
-	}
-
-	.image-btn {
-		margin-right: 0;
-	    text-align: right;
-	    padding-right: 20px;
-	}
-
-	/* Содержимое сайта */
+/* Содержимое сайта */
 
 	.media-possible {
 		padding-top: 2.25em;
