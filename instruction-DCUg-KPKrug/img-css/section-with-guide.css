@@ -2,10 +2,6 @@ body {
     background: linear-gradient(90deg, rgb(17 74 130 / 10%) 0%, rgba(255, 255, 255, 0) 50%, rgb(17 74 130 / 10%) 100%);
 }
 
-header {
-	position: fixed;
-}
-
 .dropbtn {
 	cursor: pointer;
 	display: flex;
